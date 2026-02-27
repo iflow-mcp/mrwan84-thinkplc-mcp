@@ -1,4 +1,4 @@
 export const config = {};
-config.URL = "https://192.168.238.241/api/jsonrpc";
+config.URL = "https://127.0.0.1:9999/api/jsonrpc";
 config.userName = "";
 config.pwr = "";
